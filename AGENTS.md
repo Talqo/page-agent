@@ -40,7 +40,7 @@ packages/
 ├── website/                 # @page-agent/website (private)
 ├── llms/                    # @page-agent/llms
 ├── extension/               # Browser extension
-├── page-controller/         # @page-agent/page-controller
+├── page-controller/         # @talqo/page-controller
 └── ui/                      # @page-agent/ui
 ```
 
@@ -49,7 +49,7 @@ packages/
 ### Module Boundaries
 
 - **Page Agent**: Main entry with UI. Extends PageAgentCore and adds Panel. Imports from `@page-agent/core`, `@page-agent/ui`
-- **Core**: PageAgentCore without UI. Imports from `@page-agent/llms`, `@page-agent/page-controller`
+- **Core**: PageAgentCore without UI. Imports from `@page-agent/llms`, `@talqo/page-controller`
 - **LLMs**: LLM client with MacroToolInput contract. No dependency on page-agent
 - **UI**: Panel and i18n. Decoupled from PageAgent via PanelAgentAdapter interface
 - **Page Controller**: DOM operations with optional visual feedback (SimulatorMask). No LLM dependency. Enable mask via `enableMask: true` config

@@ -3,7 +3,7 @@
  * All rights reserved.
  */
 import { type AgentConfig, PageAgentCore } from '@page-agent/core'
-import { PageController, type PageControllerConfig } from '@page-agent/page-controller'
+import { PageController, type PageControllerConfig } from '@talqo/page-controller'
 import { Panel, type PanelConfig } from '@page-agent/ui'
 
 export * from '@page-agent/core'

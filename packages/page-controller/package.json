@@ -1,6 +1,6 @@
 {
-    "name": "@page-agent/page-controller",
-    "version": "1.12.4",
+    "name": "@talqo/page-controller",
+    "version": "0.1.0",
     "type": "module",
     "main": "./src/PageController.ts",
     "types": "./src/PageController.ts",
@@ -11,6 +11,7 @@
         }
     },
     "publishConfig": {
+        "access": "public",
         "main": "./dist/lib/page-controller.js",
         "module": "./dist/lib/page-controller.js",
         "types": "./dist/lib/PageController.d.ts",
@@ -36,10 +37,10 @@
     "license": "MIT",
     "repository": {
         "type": "git",
-        "url": "https://github.com/alibaba/page-agent.git",
+        "url": "https://github.com/Talqo/page-agent.git",
         "directory": "packages/page-controller"
     },
-    "homepage": "https://alibaba.github.io/page-agent/",
+    "homepage": "https://github.com/Talqo/page-agent",
     "scripts": {
         "build": "vite build",
         "test": "vitest run",

@@ -4,7 +4,7 @@
  * All rights reserved.
  */
 import { InvokeError, LLM, type Tool } from '@page-agent/llms'
-import type { BrowserState, PageController } from '@page-agent/page-controller'
+import type { BrowserState, PageController } from '@talqo/page-controller'
 import chalk from 'chalk'
 import * as z from 'zod/v4'
 
